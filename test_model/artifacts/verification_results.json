@@ -1,0 +1,14 @@
+{
+  "n_samples": 200,
+  "all_match": true,
+  "comparison": {
+    "total_keys_serial": 200,
+    "total_keys_parallel": 200,
+    "matching_keys": 200,
+    "matching_values": 200,
+    "mismatches": []
+  },
+  "serial_time": 16.682521104812622,
+  "parallel_time": 29.313452005386353,
+  "speedup": 0.5691080361926396
+}

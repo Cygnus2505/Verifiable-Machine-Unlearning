@@ -1,0 +1,10 @@
+{
+  "times": {
+    "Serialized": 3.502721071243286,
+    "Threaded": 4.23180079460144,
+    "Multiprocessing": 25.75688600540161,
+    "SISA+Threads": 3.2882471084594727
+  },
+  "n_points": 50,
+  "n_workers": 8
+}

@@ -1,0 +1,8 @@
+{
+  "n_samples": 5000,
+  "n_shards": 50,
+  "n_workers": 8,
+  "serial_extrapolated_time": 351.692545413971,
+  "sisa_mp_time": 1205.6951229572296,
+  "speedup": 0.2916927660380416
+}
